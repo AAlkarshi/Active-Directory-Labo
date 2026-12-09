@@ -21,29 +21,14 @@ L'objectif est de développer mes compétences en administration systèmes Windo
 
 ## Architecture du laboratoire
 
-```text
-              ACTIVE DIRECTORY LAB
-                       |
-                 vartup.local
-                       |
-                 SERVER-DC-01
-                Windows Server 2022
-                192.168.10.254
-                       |
-                 Active Directory
-                       |
-                      DNS
-                       |
-                     PC-01
-                   Windows 11
-                 192.168.10.10
-```
+<img width="782" height="402" alt="Architecture" src="https://github.com/user-attachments/assets/b41f86e4-d180-4441-998f-b67cbd6f9212" />
+
 
 ## Travaux pratiques
 
 | TP | Intitulé | Description | Statut |
 |---|---|---|---|
-| TP01 | Déploiement d'une infrastructure Active Directory | Installation de Windows Server, AD DS, création du domaine et configuration DNS. | En cours de documentation |
+| TP01 | Déploiement d'une infrastructure Active Directory | Installation de Windows Server, AD DS, création du domaine et configuration DNS. | Terminé |
 | TP02 | Organisation des unités organisationnelles | Création et organisation des OU. | À documenter |
 | TP03 | Gestion des utilisateurs | Création, modification et administration des comptes. | À documenter |
 | TP04 | Gestion des groupes | Création des groupes et attribution des membres. | À documenter |
