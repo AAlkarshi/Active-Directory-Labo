@@ -140,19 +140,6 @@ Get-ADUser -Identity "yy" -Properties Enabled
 - Activation et désactivation des comptes.
 - Utilisation des commandes PowerShell pour administrer Active Directory.
 
-## 10. Captures d'écran
-
-Les captures d'écran suivantes présentent les différentes étapes de réalisation du TP :
-
-| Capture | Description |
-|---|---|
-| 01 | Structure des unités d'organisation |
-| 02 | Liste des comptes utilisateurs |
-| 03 | Groupes de sécurité créés |
-| 04 | Membres des groupes |
-| 05 | Désactivation d'un compte utilisateur |
-| 06 | Vérification de l'état du compte |
-
 ---
 
 **Projet réalisé dans le cadre de mon apprentissage de l'administration systèmes et réseaux et de la préparation aux métiers de la cybersécurité.**
