@@ -29,9 +29,7 @@ Avant de réaliser la délégation, il faut vérifier que Monique appartient bie
 
 Commande exécutée :
 
-```powershell
-Get-ADGroupMember -Identity "GG_Techniciens"
-```
+<img width="751" height="220" alt="CMDVerificationUserDansGroupe" src="https://github.com/user-attachments/assets/1ce2182b-2651-4681-b7ec-8c8f264d765e" />
 
 Vérification complémentaire depuis PC-01 :
 
@@ -55,11 +53,20 @@ Les opérations réalisées :
 4. Sélectionner la tâche de délégation de réinitialisation des mots de passe.
 5. Valider la configuration.
 
+<img width="942" height="527" alt="Groupes_UserCible" src="https://github.com/user-attachments/assets/1e9814dc-6fa7-420d-a5ab-e9570df645a7" />
+
+
 ### Autorisation sélectionnée
 
 **Réinitialiser les mots de passe utilisateur et forcer le changement de mot de passe à la prochaine ouverture de session.**
 
-Seule cette autorisation a été sélectionnée pour cette délégation.
+Seule cette autorisation a été sélectionnée pour cette délégation
+
+<img width="940" height="532" alt="ActiverReinitialisationMDPUser" src="https://github.com/user-attachments/assets/c5fa0714-3bd7-46ac-bae4-ff8e832ee0ec" />
+
+<img width="1912" height="245" alt="DroitAccorderGroupes" src="https://github.com/user-attachments/assets/aea9dee7-21c4-4406-b819-642b9ca60304" />
+
+
 
 ## 5. Réinitialisation du mot de passe de Simon Sauron
 
@@ -128,21 +135,11 @@ Cette vérification confirme que la modification du mot de passe a bien été en
 
 Pour vérifier que le nouveau mot de passe fonctionne, un test d'authentification a été réalisé depuis le poste client `PC-01`.
 
-### Vérification du contrôleur de domaine
-
-Commande exécutée :
-
-```powershell
-$env:LOGONSERVER
-```
-
-Résultat :
-
-```text
-\\SERVER-DC-01
-```
-
 PC-01 utilise bien le contrôleur de domaine SERVER-DC-01.
+
+### Test avec l'ancien mot de passe
+
+<img width="1916" height="732" alt="AncienMDPincorrect" src="https://github.com/user-attachments/assets/d06a473b-fbc9-40b2-9ee6-3327153daca4" />
 
 ### Test avec le nouveau mot de passe
 
@@ -154,19 +151,10 @@ runas /user:VARTUP\ss cmd
 
 Le nouveau mot de passe a été saisi.
 
-Une nouvelle fenêtre d'invite de commandes s'est ouverte.
-
-Pour vérifier l'identité du compte utilisé :
-
-```cmd
-whoami
-```
-
 Résultat attendu et obtenu :
 
-```text
-vartup\ss
-```
+<img width="557" height="201" alt="ConnexionAvecNouveauMDPReussi" src="https://github.com/user-attachments/assets/a839b24b-93b9-4133-95c5-72e5afacbc22" />
+
 
 Ce test confirme que le nouveau mot de passe permet d'authentifier le compte Simon Sauron.
 
