@@ -63,6 +63,7 @@ Les travaux pratiques sont organisés de manière progressive afin de présenter
 | TP02 | Gestion des utilisateurs, groupes et unités organisationnelles | Création des comptes, organisation des OU, gestion des groupes et membres | Terminé |
 | TP03 | Gestion des stratégies de groupe (GPO) | Création, liaison et application des GPO, restrictions utilisateurs | Terminé |
 | TP04 | Création et gestion des partages réseau | Permissions SMB, NTFS, groupes AD et énumération basée sur les accès (ABE) | Terminé |
+| TP05 | Administration avancée et automatisation AD | Délégation de contrôle, gestion des droits, réinitialisation des mots de passe et vérifications PowerShell | Terminé |
 
 ## Détail des travaux pratiques
 
@@ -131,6 +132,24 @@ Dossier : `TP04–Creation&Gestion-PartagesReseau-WindowsServer`
 
 Lien : https://github.com/AAlkarshi/Active-Directory-Labo/tree/main/TP04%E2%80%93Creation%26Gestion-PartagesReseau-WindowsServer
 
+### TP05 – Administration avancée et automatisation Active Directory
+
+**Objectif :** approfondir l'administration Active Directory en mettant en place une délégation de contrôle et en permettant à un utilisateur autorisé de réinitialiser les mots de passe d'autres comptes.
+
+Travaux réalisés :
+- Vérification de l'appartenance des utilisateurs aux groupes de sécurité Active Directory.
+- Mise en place d'une délégation de contrôle sur les comptes utilisateurs.
+- Attribution des droits de réinitialisation des mots de passe à un groupe autorisé.
+- Vérification des autorisations accordées.
+- Utilisation de PowerShell pour contrôler l'appartenance aux groupes.
+- Réalisation d'un test réel de réinitialisation de mot de passe avec un compte délégué.
+- Vérification du rejet de l'ancien mot de passe.
+- Vérification de la connexion avec le nouveau mot de passe.
+
+Dossier : `TP05-AdministrationAvancee_AutomatisationAD`
+
+Lien : https://github.com/AAlkarshi/Active-Directory-Labo/tree/main/TP05-AdministrationAvancee_AutomatisationAD
+
 ## Technologies et outils utilisés
 
 | Technologie / Outil | Utilisation |
@@ -159,17 +178,21 @@ Lien : https://github.com/AAlkarshi/Active-Directory-Labo/tree/main/TP04%E2%80%9
 - Gestion des stratégies de groupe (GPO).
 - Gestion des permissions et des accès aux ressources.
 - Application du principe du moindre privilège.
+- Gestion des droits de réinitialisation des mots de passe.
 
 ### Réseau et sécurité
 - Administration des partages réseau SMB.
 - Configuration des permissions NTFS.
 - Gestion des accès aux ressources partagées.
 - Configuration de l'énumération basée sur les accès (ABE).
+- Vérification des autorisations et des accès utilisateurs.
 
 ### Automatisation et diagnostic
 - Utilisation de PowerShell.
 - Vérification des configurations Active Directory.
 - Diagnostic des problèmes d'accès et d'authentification.
+- Contrôle de l'appartenance aux groupes.
+- Vérification des opérations d'administration.
 
 ## Organisation du dépôt
 
